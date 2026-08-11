@@ -1,0 +1,35 @@
+{
+  "name": "go-horse-fusion",
+  "version": "0.1.0",
+  "description": "Fast autonomous software delivery with a Terra Medium writer and bounded Sol review loops.",
+  "author": {
+    "name": "alemartins93",
+    "url": "https://github.com/alemartins93"
+  },
+  "homepage": "https://github.com/alemartins93/go-horse-fusion",
+  "repository": "https://github.com/alemartins93/go-horse-fusion",
+  "keywords": [
+    "codex",
+    "software-delivery",
+    "multi-agent",
+    "workflow"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Go Horse Fusion",
+    "shortDescription": "Autonomous delivery with focused review loops.",
+    "longDescription": "Go-Horse Fusion drives multi-milestone software work with one Terra Medium writer, selective Sol reviews, reproducible gates, milestone commits, and concise reports.",
+    "developerName": "alemartins93",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/alemartins93/go-horse-fusion",
+    "defaultPrompt": [
+      "Run this project with Go-Horse Fusion.",
+      "Deliver the next milestone with Terra Medium and Sol review.",
+      "Resume the current Go-Horse Fusion campaign."
+    ]
+  }
+}

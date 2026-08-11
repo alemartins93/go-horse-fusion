@@ -1,0 +1,4 @@
+interface:
+  display_name: "Go-Horse Fusion"
+  short_description: "Fast autonomous delivery with bounded reviews"
+  default_prompt: "Use $go-horse-fusion to deliver this project autonomously with Terra Medium writing and Sol review."
